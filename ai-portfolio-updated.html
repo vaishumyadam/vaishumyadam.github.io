@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Applied AI, predictive analytics, reinforcement learning, and creative experimentation by Vaishu Myadam.">
+  <title>All Things AI — Vaishu Myadam</title>
+  <!-- Reuses the typography and base palette already present on the main site. -->
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./ai.css">
+  <!-- Project files and media are expected in ./attachments/ using the filenames linked below. -->
+</head>
+<body>
+  <main class="ai-section" id="all-things-ai">
+    <header class="ai-header">
+      <a class="ai-back-link" href="./index.html">← Back to the rest of me</a>
+      <br><br><br><br><br><br>
+      <nav class="ai-index" aria-label="All Things AI sections">
+        <a href="#ai-featured">Featured Work <span>01</span></a>
+        <a href="#ai-create">AI + Creativity <span>02</span></a>
+        <a href="#ai-write">Writing + Ideas <span>03</span></a>
+        <a href="#ai-explore">Still Exploring <span>04</span></a>
+      </nav>
+    </header>
+
+    <section class="ai-section-intro" aria-labelledby="ai-featured">
+      <div class="ai-section-heading">
+        <p class="ai-kicker">01 / BUILD, TEST, LEARN</p>
+        <h2 id="ai-featured">A few things I’ve<br><em>made possible.</em></h2>
+      </div>
+      <p class="ai-intro-copy">I explore AI where it meets real decisions: evaluating models, improving operations, training agents, and understanding what makes automated systems reliable. These projects span client work and applied research, with confidential details intentionally kept private.</p>
+    </section>
+
+    <section class="ai-projects" aria-label="Featured AI projects">
+      <article class="ai-project ai-project-capstone">
+        <div class="ai-project-visual ai-visual-poster">
+          <div class="ai-visual-top"><span>FINANCIAL SERVICES / AI RESEARCH</span><span>01</span></div>
+          <div class="ai-poster-mark" aria-hidden="true">1,600<span>↗</span></div>
+          <p class="ai-visual-caption">Charts, tables & model benchmarking<br><small>Confidential client details omitted</small></p>
+        </div>
+        <div class="ai-project-copy">
+          <div class="ai-meta"><span>AI EVALUATION · FINANCIAL SERVICES</span><span>CONFIDENTIAL CLIENT WORK</span></div>
+          <h3>AI Accuracy in<br>Financial Documents</h3>
+          <p class="ai-project-summary">How reliably can AI extract decision-critical information from financial charts and tables? This research benchmarked five frontier and open-weight models across approximately 1,600 visual data sources to understand where automation is ready, where premium models add value, and where fine-tuning is still needed.</p>
+          <dl class="ai-facts">
+            <div><dt>The challenge</dt><dd>Financial teams depend on charts and tables, but manually extracting figures, labels, and relationships is slow and creates opportunities for error.</dd></div>
+            <div><dt>My contribution</dt><dd>Contributed to a team research effort evaluating model performance across chart types and complexity levels, and translating the results into practical deployment recommendations.</dd></div>
+            <div><dt>What it demonstrates</dt><dd>Benchmark design, AI model evaluation, quantitative analysis, error analysis, and translating technical findings into business decisions.</dd></div>
+          </dl>
+          <details class="ai-more">
+            <summary>Explore the findings <span aria-hidden="true">＋</span></summary>
+            <div class="ai-details-body">
+              <p><strong>Evaluation:</strong> Four models—Llama 4 Maverick, Claude Haiku 4.5, Claude Sonnet 4.6, and Claude Opus 4.7—were assessed using consistent prompts and performance measures including recall, value accuracy, completeness, label accuracy, latency, and cost.</p>
+              <p><strong>Key insight:</strong> Performance depended heavily on chart complexity. Simpler bars and tables were generally more automation-ready, while dense, multi-series, and more complex visualizations exposed meaningful accuracy gaps.</p>
+              <p><strong>Business recommendation:</strong> The work identified three deployment pathways: use lower-cost models where performance is already strong, use premium models where their accuracy gains justify the cost, and reserve targeted fine-tuning for high-priority tasks that remain below requirements.</p>
+              <p class="ai-placeholder-note">Client identity, proprietary data, and supporting documents are intentionally not published.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="ai-project ai-project-acl">
+        <div class="ai-project-visual ai-visual-acl">
+          <div class="ai-visual-top"><span>3M / PREDICTIVE ANALYTICS</span><span>02</span></div>
+          <div class="ai-acl-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="ai-visual-caption">From process signals to quality insight<br><small>Manufacturing analytics</small></p>
+        </div>
+        <div class="ai-project-copy">
+          <div class="ai-meta"><span>MACHINE LEARNING · OPERATIONS</span><span>CLIENT PROJECT / 3M</span></div>
+          <h3>Predictive Quality<br>Intelligence at 3M</h3>
+          <p class="ai-project-summary">A predictive analytics project exploring how manufacturing sensor data could help identify early indicators of graphic-film deformation and improve the detection of regrind-related quality issues.</p>
+          <dl class="ai-facts">
+            <div><dt>The challenge</dt><dd>Quality issues and material waste create meaningful operating costs. The goal was to identify leading indicators in production data and estimate the likelihood of deformation earlier in the process.</dd></div>
+            <div><dt>My contribution</dt><dd>Contributed to the team's data-driven investigation, model evaluation, and synthesis of findings into practical next steps for the client.</dd></div>
+            <div><dt>Methods</dt><dd>Time-series manufacturing data, classification, Random Forest, prediction-outcome analysis, and business-value modeling.</dd></div>
+          </dl>
+          <details class="ai-more">
+            <summary>Unpack the work <span aria-hidden="true">＋</span></summary>
+            <div class="ai-details-body">
+              <p><strong>Data:</strong> Six months of process-sensor and quality-control data covering 187 production runs, with a focus on three regrind categories: Caliper, Soft Edge, and Hardband.</p>
+              <p><strong>Approach:</strong> The team examined relationships between machine signals and quality outcomes, evaluated a Random Forest classifier, and compared its results with more complex modeling approaches.</p>
+              <p><strong>What we learned:</strong> Sensor data showed useful signal, while more complex models did not consistently improve results—likely reflecting the limited number of regrind examples. The presentation estimated approximately $23,400 in value captured in the evaluated scenario, with a modeled baseline savings opportunity of approximately $108,000 when scaled.</p>
+              <p><strong>Next steps:</strong> Expand the dataset, improve representation of rare regrind events, engineer more informative features, and investigate approaches that better capture temporal patterns.</p>
+              <p class="ai-placeholder-note">The public summary focuses on the project approach and high-level outcomes; no client data files are embedded.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="ai-project ai-project-agent">
+        <div class="ai-project-visual ai-visual-agent">
+          <div class="ai-visual-top"><span>AGENT AI / RESEARCH PROJECT</span><span>03</span></div>
+          <div class="ai-agent-orbit" aria-hidden="true"><span>REWARD</span><b>GRPO</b><span>POLICY</span></div>
+          <p class="ai-visual-caption">Training stable, interactive agents<br><small>Reinforcement learning</small></p>
+        </div>
+        <div class="ai-project-copy">
+          <div class="ai-meta"><span>REINFORCEMENT LEARNING · LLMs</span><span>TEAM RESEARCH</span></div>
+          <h3>Stabilizing Learning<br>in LLM Agents</h3>
+          <p class="ai-project-summary">An applied research project using RAGEN to study how language-model agents learn through interaction, reward signals, and repeated attempts—and why training can become unstable.</p>
+          <dl class="ai-facts">
+            <div><dt>The challenge</dt><dd>During reinforcement learning, an agent began repeating actions and producing invalid responses instead of improving at its task.</dd></div>
+            <div><dt>My contribution</dt><dd>Contributed to setting up and evaluating the training framework, investigating training instability, comparing configurations, and analyzing agent behavior across environments.</dd></div>
+            <div><dt>Techniques</dt><dd>RAGEN, Qwen2.5-1.5B-Instruct, Group Relative Policy Optimization (GRPO), reward-variance filtering, and PPO comparison.</dd></div>
+          </dl>
+          <details class="ai-more">
+            <summary>Research highlights <span aria-hidden="true">＋</span></summary>
+            <div class="ai-details-body">
+              <p><strong>Training stability:</strong> Reward-variance filtering helped prevent the repeated-action and invalid-response collapse observed in unfiltered runs. In the primary Sokoban experiment, validation success rose from 12.7% to 19.9%, while valid actions reached 99.6% by training step 60.</p>
+              <p><strong>Beyond Sokoban:</strong> The team tested Frozen Lake, compared GRPO with PPO, and implemented a new NumberGuess environment. In NumberGuess, validation success increased from 27.3% to 75.2% over 60 training steps.</p>
+              <p><strong>What it demonstrates:</strong> Reinforcement learning experimentation, training diagnostics, reward design, agent evaluation, and iterative technical problem-solving.</p>
+              <p class="ai-placeholder-note">Reported results are from pilot experiments and should not be interpreted as broad claims about algorithm performance.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+
+      <article class="ai-project ai-project-agent">
+        <div class="ai-project-visual ai-visual-agent">
+          <div class="ai-visual-top"><span>AGENT AI / FINAL PROJECT</span><span>04</span></div>
+          <div class="ai-agent-orbit" aria-hidden="true"><span>NEWS</span><b>AGENT</b><span>PORTFOLIO</span></div>
+          <p class="ai-visual-caption">An auditable LLM decision system<br><small>MERCURIUS</small></p>
+        </div>
+        <div class="ai-project-copy">
+          <div class="ai-meta"><span>AGENTIC SYSTEMS · FINANCIAL AI</span><span>TEAM FINAL PROJECT</span></div>
+          <h3>MERCURIUS:<br>An AI Portfolio Manager</h3>
+          <p class="ai-project-summary">Designed and evaluated an LLM-simulated portfolio manager to test whether timestamped company news improves investment decisions compared with an otherwise identical agent operating without news.</p>
+          <dl class="ai-facts">
+            <div><dt>The challenge</dt><dd>Financial news is continuous, noisy, and sometimes conflicting. An agent must connect relevant events to decisions while respecting portfolio exposures, transaction costs, and risk limits.</dd></div>
+            <div><dt>My contribution</dt><dd>Contributed to the team's agent design, controlled evaluation, and analysis of decision quality, portfolio outcomes, citations, and risk controls.</dd></div>
+            <div><dt>System design</dt><dd>News triage, event extraction, cited allocation rationales, deterministic Python guardrails, and simulated next-market-open execution.</dd></div>
+          </dl>
+          <details class="ai-more">
+            <summary>What the system revealed <span aria-hidden="true">＋</span></summary>
+            <div class="ai-details-body">
+              <p><strong>Evaluation:</strong> Compared news and no-news agents across named and masked company conditions, with matched dates, portfolios, model settings, and risk assumptions.</p>
+              <p><strong>Reliability:</strong> All 773 test citations were verified as available by decision time. Across 632 guardrail checks, no invalid portfolio passed the deterministic safety layer.</p>
+              <p><strong>Key finding:</strong> News made decision rationales more specific, but none of the eight paired validation/test comparisons showed a statistically significant return improvement. The experiment therefore did not establish measurable investment value from news under the tested conditions.</p>
+              <p><strong>What it demonstrates:</strong> Agent architecture, controlled experimentation, evidence-grounded LLM outputs, risk-aware system design, and communicating limitations—not just headline results.</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section class="ai-creative" id="ai-create" aria-labelledby="ai-creative-title">
+      <div class="ai-section-heading">
+        <p class="ai-kicker">02 / THINK × MAKE</p>
+        <h2 id="ai-creative-title">AI, but make<br><em>it creative.</em></h2>
+      </div>
+      <p class="ai-intro-copy">These two projects capture how quickly generative video is evolving. The first was created with Google Veo for the Kellogg AI Club’s AI Trailer Challenge; the second was created with Claude for my Advertising Strategy class. Together, they show how quickly the tools—and the possibilities for turning a prompt into a story—can change.</p>
+
+      <div class="ai-video-pair">
+        <article class="ai-video-card ai-video-first">
+          <div class="ai-video-stage">
+            <span class="ai-video-label">KELLOGG AI CLUB · AI TRAILER CHALLENGE</span>
+            <video class="ai-video-player" controls preload="auto" playsinline data-thumbnail-time="2" aria-label="Kellogg AI Club AI Trailer Challenge — Best Storyline winner">
+              <source src="./attachments/ai-trailer.mp4" type="video/mp4">
+              Your browser does not support embedded video. <a href="./attachments/ai-trailer.mp4">Open the AI trailer video.</a>
+            </video>
+            <span class="ai-stage-foot">GOOGLE VEO / AI TRAILER</span>
+          </div>
+          <div class="ai-video-copy">
+            <div class="ai-meta"><span>KELLOGG AI CLUB · AI TRAILER CHALLENGE</span><span class="ai-award">BEST STORYLINE · WINNER</span></div>
+            <h3>Storytelling, reimagined with AI.</h3>
+            <p>An AI-generated trailer created for the Kellogg AI Club’s AI Trailer Challenge using Google Veo. The project won Best Storyline, recognizing the narrative at the heart of the video—not just the technology used to create it.</p>
+            <details class="ai-more">
+              <summary>Behind the video <span aria-hidden="true">＋</span></summary>
+              <div class="ai-details-body">
+                <p><strong>Challenge:</strong> Use generative video to bring an original trailer concept to life.</p>
+                <p><strong>Creative tool:</strong> Google Veo.</p>
+                <p><strong>Recognition:</strong> Best Storyline winner, Kellogg AI Club AI Trailer Challenge.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="ai-video-card ai-video-second">
+          <div class="ai-video-stage">
+            <span class="ai-video-label">BEST DAD EVER · ADVERTISING STRATEGY</span>
+            <video class="ai-video-player" controls preload="auto" playsinline data-thumbnail-time="2" aria-label="Best Dad Ever Challenge video — third place, created using Claude">
+              <source src="./attachments/best-dad-ever.mp4" type="video/mp4">
+              <source src="./attachments/best-dad-ever.mov" type="video/quicktime">
+              Your browser does not support embedded video. <a href="./attachments/best-dad-ever.mp4">Open the Best Dad Ever video.</a>
+            </video>
+            <span class="ai-stage-foot">CLAUDE / ADVERTISING STRATEGY</span>
+          </div>
+          <div class="ai-video-copy">
+            <div class="ai-meta"><span>ADVERTISING STRATEGY CLASS</span><span class="ai-award">3RD PLACE</span></div>
+            <h3>Best Dad Ever.</h3>
+            <p>Created using Claude for the Best Dad Ever Challenge in my Advertising Strategy class, this project earned third place. Paired with my earlier Veo trailer, it offers a snapshot of how quickly generative AI tools and prompting workflows are advancing—and how that evolution is expanding what’s possible in creative storytelling and advertising.</p>
+            <details class="ai-more">
+              <summary>Behind the video <span aria-hidden="true">＋</span></summary>
+              <div class="ai-details-body">
+                <p><strong>Challenge:</strong> Develop a creative advertising video for the Best Dad Ever Challenge.</p>
+                <p><strong>Creative tool:</strong> Claude.</p>
+                <p><strong>Context:</strong> Advertising Strategy class.</p>
+                <p><strong>Recognition:</strong> Third place in the Best Dad Ever Challenge.</p>
+                <p><strong>Why it’s here:</strong> Alongside the earlier Veo project, this video highlights the pace of change in generative AI and the growing creative role of thoughtful prompting.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+      </div>
+      <p class="ai-editorial-aside"><span>THE THROUGH-LINE</span> From Veo to Claude, the tools keep moving. The creative instinct—and the story—still matter.</p>
+      <!-- Each video generates its own thumbnail from the 0:02 frame when the browser can decode it.
+           For broad playback support, provide best-dad-ever.mp4 encoded with H.264; the MOV is a fallback. -->
+    </section>
+
+<section class="ai-writing" id="ai-write" aria-labelledby="ai-writing-title">
+  <div class="ai-section-heading">
+    <p class="ai-kicker">03 / THINK, WRITE, QUESTION</p>
+    <h2 id="ai-writing-title">Ideas deserve<br><em>their own space.</em></h2>
+  </div>
+
+  <p class="ai-intro-copy">
+    Not everything I explore ends in a prototype. Some of it becomes
+    a question, a newsletter, or an article worth sharing. From
+    curating the evolving AI landscape to examining the intersection
+    of technology, culture, and human behavior, these are ideas I've
+    explored through writing, research, and storytelling.
+  </p>
+
+  <div class="ai-writing-list">
+
+    <!-- 01: KAI NEWSLETTERS -->
+    <article class="ai-writing-item">
+      <div class="ai-writing-number">01</div>
+      <div>
+        <p class="ai-meta">AI / NEWSLETTER</p>
+        <h3>KAI Newsletters</h3>
+        <p>
+          A biweekly newsletter I research, curate, and write for
+          the Kellogg MBA community, covering timely developments,
+          emerging applications, and important conversations in
+          artificial intelligence. Published every two weeks,
+          with editions archived in The Kelloggian for students
+          to revisit and catch up on the evolving AI landscape.
+        </p>
+      </div>
+      <div class="ai-writing-assets">
+        <a href="https://www.thekelloggian.com/post/kai-newsletter-october-19"
+           target="_blank" rel="noopener">
+          October 19 Edition &nearr;
+        </a>
+        <a href="https://www.thekelloggian.com/post/kai-newsletter-october-5"
+           target="_blank" rel="noopener">
+          October 5 Edition &nearr;
+        </a>
+      </div>
+    </article>
+
+    <!-- 02: AI AND TECHNOLOGY ARTICLES -->
+    <article class="ai-writing-item">
+      <div class="ai-writing-number">02</div>
+      <div>
+        <p class="ai-meta">KELLOGGIAN / AI & TECHNOLOGY</p>
+        <h3>Exploring AI, Builders & What's Next</h3>
+        <p>
+          Feature writing exploring the people, ideas, and
+          developments shaping artificial intelligence.
+          From conversations with founders building AI-powered
+          products to examining the broader implications of
+          emerging technologies, these pieces explore how AI
+          is changing the way we work and create.
+        </p>
+      </div>
+      <div class="ai-writing-assets">
+        <a href="https://www.thekelloggian.com/post/why-the-builder-of-an-ai-editing-service-says-he-isn-t-replacing-editors"
+           target="_blank" rel="noopener">
+          AI & the Future of Editors &nearr;
+        </a>
+        <a href="https://www.thekelloggian.com/post/david-vs-goliath-ai-excel-and-the-work-no-one-talks-about"
+           target="_blank" rel="noopener">
+          AI & the Future of Everyday Work &nearr;
+        </a>
+      </div>
+    </article>
+
+    <!-- 03: CULTURE AND HUMAN BEHAVIOR -->
+    <article class="ai-writing-item">
+      <div class="ai-writing-number">03</div>
+      <div>
+        <p class="ai-meta">SELECTED WRITING / CULTURE & HUMAN BEHAVIOR</p>
+        <h3>People, Perspectives & Modern Life</h3>
+        <p>
+          Personal essays and thought pieces examining the
+          intersection of ambition, technology, identity, and
+          human behavior. Through personal experiments,
+          observations, and original frameworks, these articles
+          explore the questions shaping how we learn, work,
+          connect, and navigate modern life.
+        </p>
+      </div>
+      <div class="ai-writing-assets">
+        <a href="./attachments/everyone-is-publishing.pdf"
+           target="_blank" rel="noopener">
+          Everyone Is Publishing. But Why? &nearr;
+        </a>
+        <a href="./attachments/taking-it-easy-is-a-skill.pdf"
+           target="_blank" rel="noopener">
+          Taking It Easy Is a Skill &nearr;
+        </a>
+      </div>
+    </article>
+
+    <!-- 04: ADDITIONAL FEATURE -->
+    <article class="ai-writing-item">
+      <div class="ai-writing-number">04</div>
+      <div>
+        <p class="ai-meta">POETS & QUANTS / FEATURE ARTICLE</p>
+        <h3>Poets & Quants</h3>
+        <p>
+          A piece in the works. I’ll add the published article here when it’s live.
+        </p>
+      </div>
+      <span class="ai-coming-soon">COMING SOON</span>
+    </article>
+
+  </div>
+</section>
+    
+
+<section class="ai-explorations" id="ai-explore" aria-labelledby="ai-explore-title">
+  <div class="ai-explore-top">
+    <div class="ai-section-heading">
+      <p class="ai-kicker">04 / OPEN TABS</p>
+      <h2 id="ai-explore-title">Still a work<br><em>in progress.</em></h2>
+    </div>
+    <p class="ai-intro-copy">
+      A collection of questions I’m exploring, ideas I’m developing, and possibilities I’m curious about through the lens of Porter’s Five Forces, plus one of my own.
+    </p>
+  </div>
+
+  <div class="ai-explore-grid">
+    <div>
+      <span>01 / COMPETITIVE RIVALRY</span>
+      <h3>One agent or many?</h3>
+      <p>Exploring when multi-agent systems outperform a single agent and when adding more agents creates complexity instead of better results.</p>
+    </div>
+
+    <div>
+      <span>02 / THREAT OF NEW ENTRANTS</span>
+      <h3>Making AI more accessible.</h3>
+      <p>How open-source models and accessible tools are changing who gets to build with AI, lowering the barrier between having an idea and making it real.</p>
+    </div>
+
+    <div>
+      <span>03 / THREAT OF SUBSTITUTES</span>
+      <h3>The case for disconnecting.</h3>
+      <p>As technology becomes more embedded in everyday life, exploring the digital detox movement and why people are looking for more intentional, offline experiences.</p>
+    </div>
+
+    <div>
+      <span>04 / BARGAINING POWER OF BUYERS</span>
+      <h3>The consumer gets a copilot.</h3>
+      <p>What happens when AI helps people research products, compare alternatives, and understand trade-offs, shifting more decision-making power to the consumer?</p>
+    </div>
+
+    <div>
+      <span>05 / BARGAINING POWER OF SUPPLIERS</span>
+      <h3>Everything starts with data.</h3>
+      <p>Looking at how data quality, access, and ownership shape what AI can actually do along with how the information behind a model influences its reliability.</p>
+    </div>
+
+    <div class="ai-explore-sixth">
+      <span>06 / MY SIXTH FORCE</span>
+      <h3>The power of possibility.</h3>
+      <p>Exploring how AI could connect new graduates and early-career professionals with mentors, transferable skills, and emerging career paths they may not know exist yet.</p>
+    </div>
+  </div>
+</section>
+
+    <footer class="ai-footer">
+      <a href="./index.html">← Back to Vaishu’s homepage</a>
+    </footer>
+  </main>
+  <script>
+    // Capture a still from 0:02 for each video and use it as the native video poster.
+    // A browser must be able to decode the selected source for automatic capture to work.
+    document.querySelectorAll('video[data-thumbnail-time]').forEach((video) => {
+      let attempted = false;
+      const captureThumbnail = () => {
+        if (attempted || !Number.isFinite(video.duration) || !video.videoWidth) return;
+        attempted = true;
+        const frameTime = Math.min(Number(video.dataset.thumbnailTime) || 2, Math.max(0, video.duration - 0.15));
+        const originalTime = video.currentTime;
+        const capture = () => {
+          try {
+            if (!video.videoWidth || !video.videoHeight) return;
+            const canvas = document.createElement('canvas');
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            const context = canvas.getContext('2d');
+            context.drawImage(video, 0, 0, canvas.width, canvas.height);
+            video.poster = canvas.toDataURL('image/jpeg', 0.88);
+            video.dataset.thumbnailCaptured = 'true';
+          } catch (error) {
+            console.info('Automatic video thumbnail capture was unavailable for this format.', error);
+          } finally {
+            if (Math.abs(video.currentTime - originalTime) > 0.05) video.currentTime = originalTime;
+          }
+        };
+        if (Math.abs(video.currentTime - frameTime) < 0.05 && video.readyState >= 2) {
+          capture();
+        } else {
+          video.addEventListener('seeked', capture, { once: true });
+          video.currentTime = frameTime;
+        }
+      };
+      video.addEventListener('loadeddata', captureThumbnail, { once: true });
+      video.addEventListener('loadedmetadata', () => {
+        if (video.readyState >= 2) captureThumbnail();
+      }, { once: true });
+      if (video.readyState >= 2) captureThumbnail();
+    });
+  </script>
+</body>
+</html>
