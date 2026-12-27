@@ -245,6 +245,7 @@
   overflow: hidden;
   background: rgba(255, 255, 255, .42);
   transition: transform .5s var(--ai-ease), box-shadow .5s ease;
+  width: 100%;
 }
 
 .ai-section .ai-project:hover {
