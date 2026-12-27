@@ -236,6 +236,13 @@
   padding: 0 clamp(22px, 7vw, 110px) 150px;
 }
 
+.ai-section .ai-projects {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  padding: 0 clamp(22px, 7vw, 110px) 150px;
+}
+
 .ai-section .ai-project {
   display: grid;
   grid-template-columns: minmax(280px, .88fr) minmax(0, 1.12fr);
@@ -246,6 +253,27 @@
   background: rgba(255, 255, 255, .42);
   transition: transform .5s var(--ai-ease), box-shadow .5s ease;
   width: 100%;
+}
+
+.ai-section .ai-project {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid var(--ai-border);
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .42);
+  transition: transform .5s var(--ai-ease), box-shadow .5s ease;
+}
+
+.ai-section .ai-project-copy {
+  width: 100%;
+  align-items: stretch;
+}
+
+.ai-section .ai-project-summary {
+  max-width: none;
 }
 
 .ai-section .ai-project:hover {
